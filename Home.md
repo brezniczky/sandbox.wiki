@@ -25,6 +25,7 @@ Paragraph two, I expect.
 #### Sub^3 header oh yes
 
 > And things work perhaps exactly as I dreamt it up long ago.
+>
 > Thanks guys!
+>
 > I'm near-impressed.
-
