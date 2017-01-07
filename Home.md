@@ -24,8 +24,8 @@ Paragraph two, I expect.
 
 #### Sub^3 header oh yes
 
-> And things work perhaps exactly as I dreamt it up long ago.
->
-> Thanks guys!
+> And things work perhaps exactly as I dreamt it up long ago. Thanks guys!
+> But how do I add a simple line-break within the paragraph?>
+> Not too sure.
 >
 > I'm near-impressed.
